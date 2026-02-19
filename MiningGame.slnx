@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MiningGame/MiningGame.csproj" />
+  <Project Path="MonoGameLibrary/MonoGameLibrary.csproj" />
+</Solution>

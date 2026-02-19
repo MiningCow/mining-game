@@ -1,0 +1,12 @@
+/Users/lev/Programming/MonoGame/MiningGame/MonoGameLibrary/bin/Debug/net8.0/MonoGameLibrary.deps.json
+/Users/lev/Programming/MonoGame/MiningGame/MonoGameLibrary/bin/Debug/net8.0/MonoGameLibrary.dll
+/Users/lev/Programming/MonoGame/MiningGame/MonoGameLibrary/bin/Debug/net8.0/MonoGameLibrary.pdb
+/Users/lev/Programming/MonoGame/MiningGame/MonoGameLibrary/obj/Debug/net8.0/MonoGameLibrary.csproj.AssemblyReference.cache
+/Users/lev/Programming/MonoGame/MiningGame/MonoGameLibrary/obj/Debug/net8.0/MonoGameLibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lev/Programming/MonoGame/MiningGame/MonoGameLibrary/obj/Debug/net8.0/MonoGameLibrary.AssemblyInfoInputs.cache
+/Users/lev/Programming/MonoGame/MiningGame/MonoGameLibrary/obj/Debug/net8.0/MonoGameLibrary.AssemblyInfo.cs
+/Users/lev/Programming/MonoGame/MiningGame/MonoGameLibrary/obj/Debug/net8.0/MonoGameLibrary.csproj.CoreCompileInputs.cache
+/Users/lev/Programming/MonoGame/MiningGame/MonoGameLibrary/obj/Debug/net8.0/MonoGameLibrary.dll
+/Users/lev/Programming/MonoGame/MiningGame/MonoGameLibrary/obj/Debug/net8.0/refint/MonoGameLibrary.dll
+/Users/lev/Programming/MonoGame/MiningGame/MonoGameLibrary/obj/Debug/net8.0/MonoGameLibrary.pdb
+/Users/lev/Programming/MonoGame/MiningGame/MonoGameLibrary/obj/Debug/net8.0/ref/MonoGameLibrary.dll
